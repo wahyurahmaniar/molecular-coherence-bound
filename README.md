@@ -2,8 +2,7 @@
 
 ![Graphical abstract](graphical_abstract.png)
 
-Code for the manuscript by Wahyu Rahmaniar (Institute of Integrated Research,
-Institute of Science Tokyo). It reproduces every number, table and figure of
+Code for the manuscript by Wahyu Rahmaniar. It reproduces every number, table and figure of
 the paper from the equations and parameter values stated there.
 
 The paper postulates that path coherence, which-path records and
