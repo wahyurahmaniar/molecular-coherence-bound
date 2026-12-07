@@ -2,15 +2,27 @@
 
 ![Graphical abstract](graphical_abstract.png)
 
-Code for the manuscript by Wahyu Rahmaniar. It reproduces every number, table and figure of
-the paper from the equations and parameter values stated there.
+Code for the manuscript by Wahyu Rahmaniar for Physics Letters A. It reproduces
+every number, table and figure of the paper from the equations and parameter
+values stated there.
+
+## Purpose
 
 The paper postulates that path coherence, which-path records and
 branch-conditioned conformational information share one finite effective
 capacity, derives from that postulate a tight upper bound on matter-wave fringe
-visibility, and evaluates it for matched constitutional isomers. The proposed
-test compares n-decane with 2,2,4,4-tetramethylhexane, two isomers matched in
-formula, mass and atom count that differ strongly in conformational entropy.
+visibility, and evaluates the bound for matched constitutional isomers. The
+proposed test compares n-decane with 2,2,4,4-tetramethylhexane, two isomers
+matched in formula, mass and atom count that differ strongly in conformational
+entropy, and the bound separates them by far more than conventional
+decoherence mechanisms do.
+
+This repository makes that chain checkable end to end. One script evaluates the
+transfer-matrix entropies and the thresholds they imply, a second checks those
+entropies against force-field and GFN2-xTB conformer calculations, a third
+re-derives every quantitative statement of the paper, and the remaining scripts
+draw the figures. Everything follows from the equations and parameter values
+given in the paper, so the scripts need no measured input data.
 
 ## Files
 
@@ -53,6 +65,28 @@ a few minutes; `numcheck.py` and Fig. 2(d) need the full run.
 - Conformer counts were obtained with RDKit 2026.09.3 and tblite 0.8.0, which
   `requirements.txt` pins. Other versions can change the number of high-energy
   minima found.
+
+## How to cite
+
+The manuscript is under review at Physics Letters A (PHYLA-D-26-02782). Until it
+appears, cite it as
+
+> W. Rahmaniar, Structure-Dependent Coherence Bound for Molecular Matter Waves
+> under Shared Finite-Capacity Hypothesis, submitted to Physics Letters A
+> (2026).
+
+```bibtex
+@article{Rahmaniar2026coherence,
+  author  = {Rahmaniar, Wahyu},
+  title   = {Structure-Dependent Coherence Bound for Molecular Matter Waves
+             under Shared Finite-Capacity Hypothesis},
+  journal = {Physics Letters A},
+  year    = {2026},
+  note    = {Submitted}
+}
+```
+
+Replace the note with the volume, article number and DOI once the paper appears.
 
 ## License
 
