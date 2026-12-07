@@ -1,0 +1,6 @@
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+# pinned: the conformer counts of conformers.py depend on these versions
+rdkit==2026.9.3
+tblite==0.8.0

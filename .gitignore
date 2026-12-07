@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+# outputs written by the scripts
+fig1_hypothesis.png
+fig2_test.png
+results.json
+conformers.json
+numerics_report.txt
